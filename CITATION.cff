@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use FireFly-S in your research, please cite the following IEEE TCAS-I paper."
+title: "FireFly-S: Exploiting Dual-Side Sparsity for Spiking Neural Networks Acceleration With Reconfigurable Spatial Architecture"
+type: software
+license: MIT
+repository-code: "https://github.com/pikkali/FireFly-S"
+url: "https://ieeexplore.ieee.org/document/10754657"
+keywords:
+  - Spiking Neural Networks
+  - Dual-Side Sparsity
+  - Fine-Grained Pruning
+  - Quantization-Aware Training
+  - Reconfigurable Spatial Architecture
+  - FPGA Accelerator
+  - SpinalHDL
+  - Xilinx KV260
+  - Hardware Accelerator
+authors:
+  - family-names: Li
+    given-names: Tenglong
+    orcid: "https://orcid.org/0009-0007-3266-2075"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+  - family-names: Li
+    given-names: Jindong
+    orcid: "https://orcid.org/0000-0002-4009-916X"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+  - family-names: Shen
+    given-names: Guobin
+    orcid: "https://orcid.org/0000-0002-4069-2107"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+  - family-names: Zhao
+    given-names: Dongcheng
+    orcid: "https://orcid.org/0000-0002-0593-8650"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences"
+  - family-names: Zhang
+    given-names: Qian
+    orcid: "https://orcid.org/0000-0001-5314-4233"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+  - family-names: Zeng
+    given-names: Yi
+    orcid: "https://orcid.org/0000-0002-9595-9091"
+    affiliation: "Institute of Automation, Chinese Academy of Sciences"
+preferred-citation:
+  type: article
+  title: "FireFly-S: Exploiting Dual-Side Sparsity for Spiking Neural Networks Acceleration With Reconfigurable Spatial Architecture"
+  journal: "IEEE Transactions on Circuits and Systems I: Regular Papers"
+  year: 2025
+  month: 8
+  volume: 72
+  issue: 8
+  start: 4007
+  end: 4020
+  doi: "10.1109/TCSI.2024.3496554"
+  url: "https://ieeexplore.ieee.org/document/10754657"
+  authors:
+    - family-names: Li
+      given-names: Tenglong
+    - family-names: Li
+      given-names: Jindong
+    - family-names: Shen
+      given-names: Guobin
+    - family-names: Zhao
+      given-names: Dongcheng
+    - family-names: Zhang
+      given-names: Qian
+    - family-names: Zeng
+      given-names: Yi

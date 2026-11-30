@@ -1,0 +1,45 @@
+# SBT / Build artifacts
+target/
+project/target/
+project/project/
+.bsp/
+build/
+
+# SpinalHDL simulation workspace & waveforms
+simWorkspace/
+*.vcd
+*.fst
+*.gtkw
+
+# Exported weights, checkpoints & datasets
+saved_params/
+train/saved_params/
+train/model/
+train/logs/
+train/datasets/
+datasets/
+*.pth
+*.pth.tar
+*.ckpt
+*.bin
+*.npy
+*.ser
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+
+# macOS / OS
+.DS_Store
+Thumbs.db
